@@ -1,13 +1,17 @@
 {
- "date": "2026-11-24",
- "generated_at": "2026-11-24T09:38:10+08:00",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T09:26:22+08:00",
  "images": {
-  "am-brief-1": "https://raw.githubusercontent.com/cowowboy/taiwan-flow-live-v2/main/data/cards/am/am-brief-1.png?d=2026-11-24"
+  "am-brief-1": "https://raw.githubusercontent.com/cowowboy/taiwan-flow-live-v2/main/data/cards/am/am-brief-1.png?d=2026-12-04",
+  "news-morning-2": "https://raw.githubusercontent.com/cowowboy/taiwan-flow-live-v2/main/data/cards/am/news-morning-2.png?d=2026-12-04",
+  "news-morning-3": "https://raw.githubusercontent.com/cowowboy/taiwan-flow-live-v2/main/data/cards/am/news-morning-3.png?d=2026-12-04"
  },
  "ratios": {
-  "am-brief-1": "1040:3760"
+  "am-brief-1": "1040:4450",
+  "news-morning-2": "1024:955",
+  "news-morning-3": "1024:553"
  },
  "previews": {
-  "am-brief-1": "https://raw.githubusercontent.com/cowowboy/taiwan-flow-live-v2/main/data/cards/am/am-brief-1-preview.png?d=2026-11-24"
+  "am-brief-1": "https://raw.githubusercontent.com/cowowboy/taiwan-flow-live-v2/main/data/cards/am/am-brief-1-preview.png?d=2026-12-04"
  }
 }
